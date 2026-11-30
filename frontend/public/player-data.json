@@ -1,5 +1,641 @@
 {
   "season": 2024,
-  "source": "",
-  "players": {}
+  "source": "https://cricsheet.org/downloads/ipl_json.zip",
+  "players": {
+    "Virat Kohli": {
+      "matches": 15,
+      "runs": 741,
+      "strikeRate": 154.7,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "MS Dhoni": {
+      "matches": 14,
+      "runs": 161,
+      "strikeRate": 220.55,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Rohit Sharma": {
+      "matches": 14,
+      "runs": 417,
+      "strikeRate": 150.0,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Jasprit Bumrah": {
+      "matches": 13,
+      "runs": 12,
+      "strikeRate": 100.0,
+      "wickets": 20,
+      "economy": 6.48,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Rishabh Pant": {
+      "matches": 13,
+      "runs": 446,
+      "strikeRate": 155.4,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Ravindra Jadeja": {
+      "matches": 14,
+      "runs": 267,
+      "strikeRate": 142.78,
+      "wickets": 8,
+      "economy": 7.85,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Pat Cummins": {
+      "matches": 16,
+      "runs": 136,
+      "strikeRate": 143.16,
+      "wickets": 18,
+      "economy": 9.28,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Sunil Narine": {
+      "matches": 14,
+      "runs": 488,
+      "strikeRate": 180.74,
+      "wickets": 17,
+      "economy": 6.69,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Jos Buttler": {
+      "matches": 11,
+      "runs": 359,
+      "strikeRate": 140.78,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Hardik Pandya": {
+      "matches": 14,
+      "runs": 216,
+      "strikeRate": 143.05,
+      "wickets": 11,
+      "economy": 10.75,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Ruturaj Gaikwad": {
+      "matches": 14,
+      "runs": 583,
+      "strikeRate": 141.16,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Shreyas Iyer": {
+      "matches": 14,
+      "runs": 351,
+      "strikeRate": 146.86,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Rinku Singh": {
+      "matches": 14,
+      "runs": 168,
+      "strikeRate": 148.67,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Yashasvi Jaiswal": {
+      "matches": 15,
+      "runs": 435,
+      "strikeRate": 155.91,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Suryakumar Yadav": {
+      "matches": 11,
+      "runs": 345,
+      "strikeRate": 167.48,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Faf du Plessis": {
+      "matches": 15,
+      "runs": 438,
+      "strikeRate": 161.62,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Rajat Patidar": {
+      "matches": 15,
+      "runs": 395,
+      "strikeRate": 177.13,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Travis Head": {
+      "matches": 15,
+      "runs": 567,
+      "strikeRate": 191.55,
+      "wickets": 0,
+      "economy": 19.2,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Aiden Markram": {
+      "matches": 11,
+      "runs": 220,
+      "strikeRate": 124.29,
+      "wickets": 0,
+      "economy": 7.5,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "David Warner": {
+      "matches": 8,
+      "runs": 168,
+      "strikeRate": 134.4,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Prithvi Shaw": {
+      "matches": 8,
+      "runs": 198,
+      "strikeRate": 163.64,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Shimron Hetmyer": {
+      "matches": 12,
+      "runs": 113,
+      "strikeRate": 163.77,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Tim David": {
+      "matches": 13,
+      "runs": 241,
+      "strikeRate": 158.55,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Tilak Varma": {
+      "matches": 13,
+      "runs": 416,
+      "strikeRate": 149.64,
+      "wickets": 0,
+      "economy": 12.0,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Nitish Rana": {
+      "matches": 2,
+      "runs": 42,
+      "strikeRate": 123.53,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Rahul Tripathi": {
+      "matches": 6,
+      "runs": 165,
+      "strikeRate": 143.48,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Shikhar Dhawan": {
+      "matches": 5,
+      "runs": 152,
+      "strikeRate": 125.62,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Phil Salt": {
+      "matches": 12,
+      "runs": 435,
+      "strikeRate": 182.01,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Jonny Bairstow": {
+      "matches": 11,
+      "runs": 298,
+      "strikeRate": 152.82,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Shivam Dube": {
+      "matches": 14,
+      "runs": 396,
+      "strikeRate": 162.3,
+      "wickets": 1,
+      "economy": 14.0,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Rachin Ravindra": {
+      "matches": 10,
+      "runs": 222,
+      "strikeRate": 160.87,
+      "wickets": 0,
+      "economy": 3.5,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Moeen Ali": {
+      "matches": 8,
+      "runs": 128,
+      "strikeRate": 130.61,
+      "wickets": 2,
+      "economy": 8.88,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Glenn Maxwell": {
+      "matches": 10,
+      "runs": 52,
+      "strikeRate": 120.93,
+      "wickets": 6,
+      "economy": 8.06,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Cameron Green": {
+      "matches": 13,
+      "runs": 255,
+      "strikeRate": 143.26,
+      "wickets": 10,
+      "economy": 8.62,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Andre Russell": {
+      "matches": 14,
+      "runs": 222,
+      "strikeRate": 185.0,
+      "wickets": 19,
+      "economy": 10.06,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Venkatesh Iyer": {
+      "matches": 14,
+      "runs": 370,
+      "strikeRate": 158.8,
+      "wickets": 0,
+      "economy": 28.0,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Ravichandran Ashwin": {
+      "matches": 14,
+      "runs": 86,
+      "strikeRate": 116.22,
+      "wickets": 9,
+      "economy": 8.49,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Abhishek Sharma": {
+      "matches": 16,
+      "runs": 484,
+      "strikeRate": 204.22,
+      "wickets": 2,
+      "economy": 7.29,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Washington Sundar": {
+      "matches": 2,
+      "runs": 0,
+      "strikeRate": 0.0,
+      "wickets": 1,
+      "economy": 14.6,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Axar Patel": {
+      "matches": 14,
+      "runs": 235,
+      "strikeRate": 131.28,
+      "wickets": 11,
+      "economy": 7.66,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Mitchell Marsh": {
+      "matches": 4,
+      "runs": 61,
+      "strikeRate": 160.53,
+      "wickets": 1,
+      "economy": 12.88,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Sam Curran": {
+      "matches": 13,
+      "runs": 270,
+      "strikeRate": 123.29,
+      "wickets": 16,
+      "economy": 10.15,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Liam Livingstone": {
+      "matches": 7,
+      "runs": 111,
+      "strikeRate": 142.31,
+      "wickets": 3,
+      "economy": 7.0,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Harpreet Brar": {
+      "matches": 13,
+      "runs": 75,
+      "strikeRate": 138.89,
+      "wickets": 7,
+      "economy": 7.97,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Deepak Chahar": {
+      "matches": 8,
+      "runs": 0,
+      "strikeRate": null,
+      "wickets": 5,
+      "economy": 8.6,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Tushar Deshpande": {
+      "matches": 13,
+      "runs": 0,
+      "strikeRate": 0.0,
+      "wickets": 17,
+      "economy": 8.83,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Matheesha Pathirana": {
+      "matches": 6,
+      "runs": 0,
+      "strikeRate": null,
+      "wickets": 13,
+      "economy": 7.68,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Gerald Coetzee": {
+      "matches": 10,
+      "runs": 14,
+      "strikeRate": 63.64,
+      "wickets": 13,
+      "economy": 10.18,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Piyush Chawla": {
+      "matches": 11,
+      "runs": 15,
+      "strikeRate": 100.0,
+      "wickets": 13,
+      "economy": 8.91,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Mohammed Siraj": {
+      "matches": 14,
+      "runs": 12,
+      "strikeRate": 150.0,
+      "wickets": 15,
+      "economy": 9.19,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Yash Dayal": {
+      "matches": 14,
+      "runs": 0,
+      "strikeRate": null,
+      "wickets": 15,
+      "economy": 9.15,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Karn Sharma": {
+      "matches": 9,
+      "runs": 31,
+      "strikeRate": 206.67,
+      "wickets": 7,
+      "economy": 10.58,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Mitchell Starc": {
+      "matches": 13,
+      "runs": 9,
+      "strikeRate": 81.82,
+      "wickets": 17,
+      "economy": 10.61,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Varun Chakravarthy": {
+      "matches": 14,
+      "runs": 0,
+      "strikeRate": null,
+      "wickets": 21,
+      "economy": 8.04,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Harshit Rana": {
+      "matches": 12,
+      "runs": 0,
+      "strikeRate": null,
+      "wickets": 19,
+      "economy": 9.08,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Trent Boult": {
+      "matches": 15,
+      "runs": 14,
+      "strikeRate": 87.5,
+      "wickets": 16,
+      "economy": 8.31,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Yuzvendra Chahal": {
+      "matches": 15,
+      "runs": 0,
+      "strikeRate": null,
+      "wickets": 18,
+      "economy": 9.41,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Sandeep Sharma": {
+      "matches": 10,
+      "runs": 0,
+      "strikeRate": null,
+      "wickets": 13,
+      "economy": 8.18,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Bhuvneshwar Kumar": {
+      "matches": 16,
+      "runs": 23,
+      "strikeRate": 79.31,
+      "wickets": 11,
+      "economy": 9.35,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "T Natarajan": {
+      "matches": 14,
+      "runs": 0,
+      "strikeRate": null,
+      "wickets": 19,
+      "economy": 9.06,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Kuldeep Yadav": {
+      "matches": 11,
+      "runs": 47,
+      "strikeRate": 114.63,
+      "wickets": 16,
+      "economy": 8.65,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Khaleel Ahmed": {
+      "matches": 14,
+      "runs": 0,
+      "strikeRate": null,
+      "wickets": 17,
+      "economy": 9.58,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Mukesh Kumar": {
+      "matches": 10,
+      "runs": 3,
+      "strikeRate": 33.33,
+      "wickets": 17,
+      "economy": 10.37,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Arshdeep Singh": {
+      "matches": 14,
+      "runs": 4,
+      "strikeRate": 133.33,
+      "wickets": 19,
+      "economy": 10.03,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Ishan Kishan": {
+      "matches": 14,
+      "runs": 320,
+      "strikeRate": 148.84,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Dinesh Karthik": {
+      "matches": 15,
+      "runs": 326,
+      "strikeRate": 187.36,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Sanju Samson": {
+      "matches": 15,
+      "runs": 531,
+      "strikeRate": 153.47,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Heinrich Klaasen": {
+      "matches": 16,
+      "runs": 479,
+      "strikeRate": 171.07,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Jitesh Sharma": {
+      "matches": 14,
+      "runs": 187,
+      "strikeRate": 131.69,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Nehal Wadhera": {
+      "matches": 6,
+      "runs": 109,
+      "strikeRate": 129.76,
+      "wickets": 0,
+      "economy": 6.5,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Will Jacks": {
+      "matches": 8,
+      "runs": 230,
+      "strikeRate": 175.57,
+      "wickets": 2,
+      "economy": 11.11,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Riyan Parag": {
+      "matches": 15,
+      "runs": 573,
+      "strikeRate": 149.22,
+      "wickets": 0,
+      "economy": 9.0,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Dhruv Jurel": {
+      "matches": 14,
+      "runs": 195,
+      "strikeRate": 138.3,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Nitish Kumar Reddy": {
+      "matches": 13,
+      "runs": 303,
+      "strikeRate": 142.92,
+      "wickets": 3,
+      "economy": 11.62,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Tristan Stubbs": {
+      "matches": 14,
+      "runs": 378,
+      "strikeRate": 190.91,
+      "wickets": 3,
+      "economy": 7.5,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Jake Fraser-McGurk": {
+      "matches": 9,
+      "runs": 330,
+      "strikeRate": 234.04,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Ashutosh Sharma": {
+      "matches": 11,
+      "runs": 189,
+      "strikeRate": 167.26,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Shashank Singh": {
+      "matches": 14,
+      "runs": 354,
+      "strikeRate": 164.65,
+      "wickets": 1,
+      "economy": 5.0,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Prabhsimran Singh": {
+      "matches": 14,
+      "runs": 334,
+      "strikeRate": 156.81,
+      "wickets": 0,
+      "economy": null,
+      "statsSource": "https://cricsheet.org/downloads/ipl_json.zip"
+    },
+    "Devon Conway": {
+      "statsSource": null
+    }
+  }
 }
