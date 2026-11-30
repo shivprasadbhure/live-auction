@@ -23,5 +23,16 @@ Each phone joins with room code/password and franchise. Admin approves everyone,
 From the root, `javac -d out backend/src/main/java/com/iplauction/Engine.java backend/src/main/java/com/iplauction/Players.java backend/src/test/java/com/iplauction/EngineCheck.java` then `java -cp out com.iplauction.EngineCheck`.
 
 ## Scope / limitations
-The starter uses in-memory rooms, no persistence or H2 yet. Restart loses rooms. Room passwords are held in memory and LAN traffic is plaintext HTTP; use trusted private networks only. Native WebSockets send state snapshots rather than STOMP events. The backend remains authoritative. All 80 player names are a curated illustrative 2024 roster selection, not independently verified in this environment; base prices (₹2 crore or ₹50 lakh) and bid tiers are simulation values, not official auction data. ₹120 crore purse, 10-player cap and four overseas slots are simulation settings. Initials replace portraits/logos until assets with suitable permissions are obtained. No QR, configurable timer, production build packaging, room recovery, Redis or Docker yet. No real payments. This is an unofficial fan project.
+The starter uses in-memory rooms, no persistence or H2 yet. Restart loses rooms. Room passwords are held in memory and LAN traffic is plaintext HTTP; use trusted private networks only. Native WebSockets send state snapshots rather than STOMP events. The backend remains authoritative. All 80 player names are a curated illustrative 2024 roster selection, not independently verified in this environment; base prices (₹2 crore or ₹50 lakh) and bid tiers are simulation values, not official auction data. ₹120 crore purse, 10-player cap and four overseas slots are simulation settings. Initials replace portraits/logos until assets with suitable permissions are obtained. No configurable timer, production build packaging, room recovery, Redis or Docker yet. No real payments. This is an unofficial fan project.
 
+
+## Android app (v0.2)
+The same React UI is wrapped with Capacitor 7. Install Android Studio, Android SDK and JDK 21. From frontend run:
+```powershell
+npm install
+npm run build
+npm run android:init
+npm run android:sync
+npm run android:open
+```
+Run android:init only once. For subsequent changes run android:sync. In Android Studio build an APK or run on a connected device. The generated android directory is local, not included in this commit. Start backend and Vite as above. Enter the laptop private IPv4 address with port 5173, then room code/password. Native uses HTTP snapshots every 400ms rather than WebSockets; browser uses WebSockets. The auctioneer can enter their LAN joining URL to generate a QR for browser users. Native users type the address manually. Bid taps have haptic feedback. Use trusted private Wi-Fi only; HTTP is unencrypted. Run npm run test:network to check address validation. Android compilation and physical-device connectivity must be verified locally. No APK supplied. Native QR scanning, native CSV sharing, persistent app sessions and iOS packaging remain pending.

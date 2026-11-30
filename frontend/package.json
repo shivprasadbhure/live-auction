@@ -1,1 +1,27 @@
-{"name":"live-auction-ui","private":true,"version":"0.1.0","type":"module","scripts":{"dev":"vite --host 0.0.0.0","build":"vite build","preview":"vite preview --host 0.0.0.0"},"dependencies":{"react":"^19.1.1","react-dom":"^19.1.1"},"devDependencies":{"vite":"^7.1.0"}}
+{
+  "name": "live-auction-ui",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "android:init": "cap add android",
+    "android:sync": "npm run build && cap sync android && node scripts/android-lan.mjs",
+    "android:open": "cap open android",
+    "test:network": "node tests/network.test.mjs"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/haptics": "^7.0.0",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0",
+    "@capacitor/cli": "^7.0.0"
+  }
+}
