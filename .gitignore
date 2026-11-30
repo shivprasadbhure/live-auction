@@ -8,3 +8,7 @@ target/
 .env
 out/
 
+
+backend/data/
+*.mv.db
+*.trace.db
