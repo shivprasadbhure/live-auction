@@ -1,12 +1,18 @@
 """One-time online import. Run from frontend; the generated JSON is used offline."""
-import collections, io, json, pathlib, re, urllib.request, zipfile, unicodedata
+import collections, io, json, pathlib, re, urllib.request, zipfile, unicodedata, argparse
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 SOURCE="https://cricsheet.org/downloads/ipl_json.zip"
 def norm(n):
     return ''.join(c for c in unicodedata.normalize('NFKD',n.lower()) if c.isascii() and c.isalnum())
 names=re.findall(r'new Engine.Player\("([^"]+)"', (ROOT.parent/'backend/src/main/java/com/iplauction/Players.java').read_text(encoding='utf-8'))
-with urllib.request.urlopen(SOURCE,timeout=120) as response:
-    archive=zipfile.ZipFile(io.BytesIO(response.read()))
+parser=argparse.ArgumentParser()
+parser.add_argument('--zip',type=pathlib.Path,help='Use a previously downloaded Cricsheet ZIP')
+args=parser.parse_args()
+if args.zip:
+    archive=zipfile.ZipFile(args.zip)
+else:
+    with urllib.request.urlopen(SOURCE,timeout=120) as response:
+        archive=zipfile.ZipFile(io.BytesIO(response.read()))
 stats=collections.defaultdict(collections.Counter)
 seen=collections.defaultdict(set)
 for filename in archive.namelist():
@@ -42,8 +48,14 @@ for name in names:
 target=ROOT/'public/player-data.json'
 target.parent.mkdir(exist_ok=True)
 old=json.loads(target.read_text(encoding='utf-8')).get('players',{}) if target.exists() else {}
-for name,d in out.items():
-    for field in ('image','credit'):
+if not seen:
+    raise SystemExit('No IPL 2024 matches found; existing catalog preserved.')
+for name in names:
+    d=out.setdefault(name,{})
+    for field in ('image','credit','imageSource','imageLicense'):
         if old.get(name,{}).get(field): d[field]=old[name][field]
-target.write_text(json.dumps({'season':2024,'source':SOURCE,'players':out},indent=2),encoding='utf-8')
-print(f'Imported {len(out)}/{len(names)} players. Review unresolved names: {missing}')
+    d['statsSource']=SOURCE if name not in missing else None
+temp=target.with_suffix('.tmp')
+temp.write_text(json.dumps({'season':2024,'source':SOURCE,'players':out},indent=2),encoding='utf-8')
+temp.replace(target)
+print(f'Imported {len(names)-len(missing)}/{len(names)} players. Review unresolved names: {missing}')
