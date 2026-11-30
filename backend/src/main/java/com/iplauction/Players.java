@@ -166,5 +166,13 @@ public final class Players {
   Map.entry("Shashank Singh","Emerging / Uncapped"),
   Map.entry("Prabhsimran Singh","Emerging / Uncapped")
  );
+ /** Keep bucket order, but conceal exact lot order even from clients with the public roster. */
+ public static List<Engine.Player> newQueue(Random random){
+  Map<String,List<Engine.Player>> groups=new LinkedHashMap<>();
+  for(Engine.Player p:ALL)groups.computeIfAbsent(bucket(p),k->new ArrayList<>()).add(p);
+  List<Engine.Player> queue=new ArrayList<>();
+  for(List<Engine.Player> group:groups.values()){Collections.shuffle(group,random);queue.addAll(group);}
+  return queue;
+ }
  public static String bucket(Engine.Player p){return p==null?"":BUCKETS.getOrDefault(p.name(),"Other");}
 }
