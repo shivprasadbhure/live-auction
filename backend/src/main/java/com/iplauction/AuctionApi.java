@@ -17,5 +17,6 @@ public class AuctionApi {
  @PostMapping("/rooms/{code}/ready") public void ready(@PathVariable String code,@RequestHeader("X-Session") String t){e.ready(code,t);}
  @PostMapping("/rooms/{code}/control") public void control(@PathVariable String code,@RequestHeader("X-Session") String t,@RequestBody Control x){e.control(code,t,x.action());}
  @PostMapping("/rooms/{code}/bid") public void bid(@PathVariable String code,@RequestHeader("X-Session") String t,@RequestBody Offer x){e.bid(code,t,x.index(),x.amount());}
+ @ExceptionHandler(IllegalStateException.class) public ResponseEntity<?> unavailable(IllegalStateException ex){return ResponseEntity.status(503).body(Map.of("error","Auction storage unavailable; contact host"));}
  @ExceptionHandler(IllegalArgumentException.class) public ResponseEntity<?> invalid(IllegalArgumentException ex){return ResponseEntity.badRequest().body(Map.of("error",ex.getMessage()));}
 }
