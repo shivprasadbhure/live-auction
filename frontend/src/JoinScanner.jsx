@@ -7,7 +7,7 @@ export function parseJoinQR(raw){
  const u=new URL(raw);
  const room=u.searchParams.get('room');
  if(!/^\d{6}$/.test(room||'')||u.pathname!=='/'||u.username||u.password||u.hash)throw Error('Not a valid auction room QR.');
- return {room,host:hostUrl(u.origin)};
+ return {room,host:u.protocol==='https:'&&u.origin===location.origin?u.origin:hostUrl(u.origin)};
 }
 export default function JoinScanner({onJoin}){
  const [error,setError]=useState(''),[busy,setBusy]=useState(false);
